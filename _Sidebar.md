@@ -29,5 +29,4 @@
 - [封印物与活性](Sealed-Artifacts)
 - [神奇物品与道具](Items-and-Curios)
 - [NPC 好感度](Favorability)
-- [按键对照](Keybinds)
 - [常见问题](FAQ)

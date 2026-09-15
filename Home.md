@@ -37,6 +37,10 @@
 
 - [魔药与配方](Potions-and-Recipes) —— 十条途径全部 90 条魔药配方
 - [晋升仪式一览](Rituals) —— 每个序列的仪式条件
+- [材料与消耗品](Items-Materials) —— 非凡特性、血液、符文等
+- [武器](Items-Weapons) —— 模组新增的全部武器与基础数值
+- [亵渎之牌](Items-Cards) —— 二十二张神之牌的权柄与代价
+- [饰品防具与杂项](Items-Misc) —— 防具、弹药、钥匙、宠物与其他道具
 - [封印物与活性](Sealed-Artifacts) —— 活性机制、厄运爆发与压制办法
 - [神奇物品与道具](Items-and-Curios) —— 门途径十二件神奇物品
 - [NPC 好感度](Favorability) —— 好感度怎么升、有什么用

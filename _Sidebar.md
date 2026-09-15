@@ -22,6 +22,10 @@
 
 - [魔药与配方](Potions-and-Recipes)
 - [晋升仪式一览](Rituals)
+- [材料与消耗品](Items-Materials)
+- [武器](Items-Weapons)
+- [亵渎之牌](Items-Cards)
+- [饰品防具与杂项](Items-Misc)
 - [封印物与活性](Sealed-Artifacts)
 - [神奇物品与道具](Items-and-Curios)
 - [NPC 好感度](Favorability)
